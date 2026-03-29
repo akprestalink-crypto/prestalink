@@ -39,8 +39,12 @@ async function testEndpoint(method, url, data = null, expectedStatus = 200, desc
     }
     
     const response = await axios(config);
-    
-    if (response.status === expectedStatus) {
+
+    const statusOk = Array.isArray(expectedStatus)
+      ? expectedStatus.includes(response.status)
+      : response.status === expectedStatus;
+
+    if (statusOk) {
       log(`✅ ${method} ${url} - OK (${response.status})`, 'success');
       results.passed.push({ method, url, status: response.status, description });
       return true;
