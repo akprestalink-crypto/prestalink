@@ -6,7 +6,7 @@ Cursor'da GitHub bağlı ama Git push için ayrı token gerekiyor.
 ## ✅ Çözüm: Personal Access Token
 
 ### ADIM 1: Token Oluştur (2 dakika)
-1. https://github.com → Login (`saranurmemet`)
+1. https://github.com → İlgili GitHub hesabınızla giriş yapın
 2. Profil → **Settings**
 3. Sol menü → **Developer settings**
 4. **Personal access tokens** → **Tokens (classic)**
@@ -20,12 +20,12 @@ Cursor'da GitHub bağlı ama Git push için ayrı token gerekiyor.
 ### ADIM 2: Push Yap
 PowerShell'de:
 ```powershell
-cd C:\Users\RANDOM\Desktop\prestalink
+cd <PrestaLink-proje-klasörünüz>
 git push -u origin main
 ```
 
 **Sorulduğunda:**
-- **Username:** `saranurmemet`
+- **Username:** GitHub kullanıcı adınız (depoya erişimi olan hesap)
 - **Password:** Token'ı yapıştırın (şifre değil!)
 
 ---

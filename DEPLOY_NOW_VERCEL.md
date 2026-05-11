@@ -6,7 +6,7 @@
 1. Tarayıcıda açın: https://vercel.com
 2. **Sign Up** tıklayın
 3. **Continue with GitHub** seçin (önerilen)
-4. GitHub hesabınızı yetkilendirin (`saranurmemet`)
+4. GitHub hesabınızı yetkilendirin (kullandığınız GitHub kullanıcısı / organizasyon)
 5. Vercel hesabınız hazır! ✅
 
 ### 2.2. Proje Oluşturma

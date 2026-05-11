@@ -1,7 +1,7 @@
 # 🔧 GitHub Push Sorunu Çözümü
 
 ## Sorun
-Git eski kullanıcı adı (memetsaranur) ile push yapmaya çalışıyor ama yeni repository saranurmemet kullanıcısına ait.
+Git, Windows Credential Manager veya eski `origin` URL’si nedeniyle **yanlış GitHub hesabı** ile push yapmaya çalışıyor; depo ise başka bir kullanıcı veya organizasyona ait olabilir.
 
 ## Çözüm 1: Windows Credential Manager'dan Eski Bilgileri Silme
 
@@ -24,7 +24,7 @@ Git eski kullanıcı adı (memetsaranur) ile push yapmaya çalışıyor ama yeni
    ```
 
 6. GitHub kullanıcı adı ve şifre soracak:
-   - **Username:** `saranurmemet`
+   - **Username:** Depoyu sahip olan **sizin** GitHub kullanıcı adınız (veya PAT’te izin verilen hesap)
    - **Password:** GitHub Personal Access Token (şifre değil!)
 
 ## Çözüm 2: Personal Access Token Oluşturma
@@ -42,7 +42,7 @@ Eğer şifre çalışmazsa Personal Access Token kullanın:
 9. **Token'ı kopyalayın** (bir daha gösterilmez!)
 
 10. Push yaparken:
-    - **Username:** `saranurmemet`
+    - **Username:** İlgili GitHub kullanıcı adınız
     - **Password:** Kopyaladığınız token'ı yapıştırın
 
 ## Çözüm 3: SSH Kullanma (Alternatif)
@@ -55,7 +55,7 @@ SSH key kullanarak da yapabilirsiniz, ama şimdilik Personal Access Token daha h
 
 Credential Manager'dan temizledikten sonra:
 ```powershell
-cd C:\Users\RANDOM\Desktop\prestalink
+cd <PrestaLink-proje-klasörünüz>
 git push -u origin main
 ```
 

@@ -3,7 +3,7 @@
 ## 📋 ADIM 1: Personal Access Token Oluşturma
 
 ### 1.1. GitHub'a Giriş
-1. https://github.com → **Login** (saranurmemet hesabıyla)
+1. https://github.com → **Login** (depoya erişimi olan GitHub hesabınızla)
 2. Sağ üstte profil fotoğrafı → **Settings**
 
 ### 1.2. Developer Settings
@@ -55,7 +55,7 @@
 
 ### 3.1. PowerShell'de Push
 ```powershell
-cd C:\Users\RANDOM\Desktop\prestalink
+cd <PrestaLink-proje-klasörünüz>
 git push -u origin main
 ```
 
@@ -63,10 +63,10 @@ git push -u origin main
 Git size soracak:
 
 1. **Username for 'https://github.com':**
-   - `saranurmemet` yazın
+   - GitHub kullanıcı adınızı yazın
    - Enter
 
-2. **Password for 'https://saranurmemet@github.com':**
+2. **Password for 'https://<kullanıcı>@github.com':**
    - ⚠️ **Şifre değil!** Personal Access Token'ı yapıştırın
    - Token'ı kopyalayıp yapıştırın
    - Enter
@@ -76,7 +76,7 @@ Push başarılı olursa:
 ```
 Enumerating objects: ...
 Writing objects: 100% ...
-To https://github.com/saranurmemet/prestalink.git
+To https://github.com/YOUR_ORG_OR_USER/prestalink.git
  * [new branch]      main -> main
 Branch 'main' set up to track 'remote branch 'main' from 'origin'.
 ```
@@ -105,7 +105,7 @@ git config --global credential.helper store
 - ✅ Eski credential'lar silindi mi?
 
 ### "Authentication failed" hatası
-- ✅ Username: `saranurmemet` (doğru mu?)
+- ✅ Username: Doğru GitHub kullanıcı adı mı?
 - ✅ Password: Token (şifre değil!)
 
 ### Token çalışmıyor
@@ -118,7 +118,7 @@ git config --global credential.helper store
 ## ✅ Başarı Kontrolü
 
 Push başarılı olduktan sonra:
-1. https://github.com/saranurmemet/prestalink adresine gidin
+1. `https://github.com/YOUR_ORG_OR_USER/prestalink` adresine gidin (kendi repo yolunuzla değiştirin)
 2. Dosyalarınız görünüyor mu? ✅
 3. "Initial commit" mesajı görünüyor mu? ✅
 
